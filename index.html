@@ -151,12 +151,12 @@
       <h2>LINE / カカオトークで今すぐ相談</h2>
       <p style="font-size:0.85rem; color:#666; margin-bottom:12px;">到着時間・目的地・人数をお送りいただければ、数分以内にお見積りと予約確認をお返しします。</p>
       <div class="contact-buttons">
-        <!-- 본인의 LINE ID 친구추가 URL 또는 ID를 입력하세요 -->
-        <a href="https://line.me/ti/p/~YOUR_LINE_ID" class="btn-contact btn-line" target="_blank">
+        <!-- LINE 공식 계정: https://line.me/ti/p/7uUbqYgg2a -->
+        <a href="https://line.me/ti/p/7uUbqYgg2a" class="btn-contact btn-line" target="_blank">
           LINEで簡単予約・相談 (推奨)
         </a>
-        <!-- 본인의 카카오톡 오픈채팅 또는 링크를 입력하세요 -->
-        <a href="https://open.kakao.com/o/YOUR_KAKAO_LINK" class="btn-contact btn-kakao" target="_blank">
+        <!-- 카카오톡 채널: https://pf.kakao.com/_EgVNn -->
+        <a href="https://pf.kakao.com/_EgVNn" class="btn-contact btn-kakao" target="_blank">
           KakaoTalkで相談
         </a>
         <a href="tel:010-5196-8204" class="btn-contact btn-tel">
@@ -200,8 +200,8 @@
 
   <!-- 하단 고정 바 -->
   <div class="bottom-bar">
-    <a href="https://line.me/ti/p/~YOUR_LINE_ID" class="bar-line" target="_blank">LINE予約</a>
-    <a href="https://open.kakao.com/o/YOUR_KAKAO_LINK" class="bar-kakao" target="_blank">KakaoTalk</a>
+    <a href="https://line.me/ti/p/7uUbqYgg2a" class="bar-line" target="_blank">LINE予約</a>
+    <a href="https://pf.kakao.com/_EgVNn" class="bar-kakao" target="_blank">KakaoTalk</a>
     <a href="tel:010-5196-8204" class="bar-tel">電話相談</a>
   </div>
 
@@ -217,10 +217,10 @@
 
       const message = `【金海空港コールバン予約リクエスト】\n・お名前: ${name}\n・日時: ${date}\n・フライト: ${flight}\n・人数/荷物: ${passengers}\n・目的地: ${dest}\n・連絡先: ${contact}`;
       
-      // 복사 후 카카오나 라인으로 유도
+      // 복사 후 라인으로 유도
       navigator.clipboard.writeText(message).then(() => {
         alert("予約内容がコピーされました。LINEまたはKakaoTalkに貼り付けて送信してください！");
-        window.location.href = "https://line.me/ti/p/~YOUR_LINE_ID";
+        window.location.href = "https://line.me/ti/p/7uUbqYgg2a";
       });
     }
   </script>
